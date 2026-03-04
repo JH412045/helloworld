@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warm Hello World</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="background-anim"></div>
+
+    <div class="card glass">
+        <header>
+            <div class="theme-toggle" id="themeBtn" title="切換模式">
+                <i class="fas fa-sun"></i>
+            </div>
+            <select id="langSelect" class="lang-selector">
+                <option value="zh-TW">🇹🇼 繁體中文</option>
+                <option value="en-US">🇺🇸 English</option>
+                <option value="ja-JP">🇯🇵 日本語</option>
+                <option value="fr-FR">🇫🇷 Français</option>
+            </select>
+        </header>
+
+        <main>
+            <div class="time-display" id="timeDisplay">00:00</div>
+            <h1 class="greeting" id="greetingText"></h1>
+            <p class="sub-text" id="subText"></p>
+        </main>
+
+        <footer>
+            <button id="speakBtn" class="action-btn">
+                <i class="fas fa-volume-up"></i> <span id="btnText">聆聽問候</span>
+            </button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
